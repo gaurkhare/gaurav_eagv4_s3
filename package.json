@@ -1,0 +1,20 @@
+{
+  "name": "tab-session-saver",
+  "version": "3.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Chrome extension: save and restore tab sessions, with Organize with AI and Tab Agent (EAG V4)",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "e2e": "node test/e2e.mjs",
+    "e2e:ai": "node test/e2e-ai.mjs",
+    "e2e:agent": "node test/e2e-agent.mjs",
+    "bench": "node bench/logic.bench.js",
+    "eval": "node eval/cli.mjs",
+    "logs": "node eval/agent-logs.mjs",
+    "zip": "zip -r tab-session-saver-v3.zip manifest.json background.js lib agent popup options eval icons"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}

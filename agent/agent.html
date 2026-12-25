@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Tab Agent</title>
+  <link rel="stylesheet" href="agent.css">
+</head>
+<body>
+  <header>
+    <h1>Tab Agent</h1>
+    <span id="model" class="muted"></span>
+    <button id="settings" class="link">Settings</button>
+  </header>
+
+  <form id="form">
+    <label for="question">Ask about your open tabs or saved sessions</label>
+    <textarea id="question" rows="3"></textarea>
+    <div class="row">
+      <button id="run" class="primary">Run agent</button>
+      <button id="stop" type="button" hidden>Stop</button>
+    </div>
+  </form>
+  <section id="examples" aria-label="Examples"></section>
+
+  <main id="trace" aria-live="polite"></main>
+
+  <footer>
+    <span id="logInfo" class="muted"></span>
+    <button id="download">Download logs</button>
+    <button id="clear">Clear logs</button>
+    <p class="muted">Logs include tab titles, addresses and page text. Read them before you share them.</p>
+  </footer>
+  <script type="module" src="agent.js"></script>
+</body>
+</html>
